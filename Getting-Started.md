@@ -16,7 +16,7 @@
 Заходим в конфиг в который создался ранее и меняем ссылки на свой
 ***
 ## displayUrls
-    "gui": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/gui/",
+    "gui": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/gui/en.json",
     "server": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/server/",
     "small": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/small/"
 ***
