@@ -31,3 +31,5 @@ For normal job you need to upload an images for:
 
 Examples of default states has there [github.com/ijo42/Uplink/tree/data/ExampleAssets](https://github.com/ijo42/Uplink/tree/data/ExampleAssets)
 
+
+For next, read [[EN] Uplink Configurate](https://github.com/ijo42/Uplink/wiki/%5BEN%5D-Uplink-Configurate)
