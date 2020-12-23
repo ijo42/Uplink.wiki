@@ -20,3 +20,5 @@
     "server": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/server/",
     "small": "https://raw.githubusercontent.com/ijo42/Uplink/data/data/small/"
 ***
+
+Более подробно рассказывается в англоязычных статьях, рекомендую к прочтению [[EN] Discord App setup](https://github.com/ijo42/Uplink/wiki/%5BEN%5D-Discord-App-setup)
