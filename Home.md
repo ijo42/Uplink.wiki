@@ -2,7 +2,7 @@ Welcome to the Uplink wiki!
 
 There has several pages.
 
-For start I recommend read [[EN\] Discord App setup](https://github.com/ijo42/Uplink/wiki/[EN]-Discord-App-setup). If it's your first Discord app, this will be usable.
+For start I recommend read [[EN] Discord App setup](https://github.com/ijo42/Uplink/wiki/[EN]-Discord-App-setup). If it's your first Discord app, this will be usable.
 
 For deep-meaning of Uplink config read [[EN] Uplink Configurate](https://github.com/ijo42/Uplink/wiki/%5BEN%5D-Uplink-Configurate) *or source*
 
